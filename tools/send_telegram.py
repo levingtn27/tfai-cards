@@ -15,8 +15,6 @@ STALE_HOURS = 6
 token = os.environ.get("TELEGRAM_BOT_TOKEN", "")
 chat = os.environ.get("TELEGRAM_CHAT_ID", "")
 dry = os.environ.get("DRY_RUN") == "1"
-if not dry and (not token or not chat):
-    sys.exit("TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID missing")
 
 def api(method, params):
     data = urllib.parse.urlencode(params).encode()
@@ -44,6 +42,8 @@ for path in sorted(glob.glob("telegram/queue/*.json")):
         text = it["text"]
         photo = it.get("photo")
         print(f"sending {iid} (due {it['send_at']})")
+        if not dry and (not token or not chat):
+            sys.exit("TELEGRAM_BOT_TOKEN / TELEGRAM_CHAT_ID missing (set repo secrets)")
         if dry:
             log.append(f"{iid} dry-run")
             continue
