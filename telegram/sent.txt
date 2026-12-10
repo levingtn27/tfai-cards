@@ -11,3 +11,4 @@
 2026-12-09-small-business-owners sent msg=154
 2026-12-09-visual-content-evaluator sent msg=155
 2026-12-10-ai-video-evaluator sent msg=156
+2026-12-10-maltese-language-audio-qa-expert sent msg=157
