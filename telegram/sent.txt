@@ -17,3 +17,4 @@
 2026-12-11-human-ai-interaction-evaluator-creative-writing sent msg=160
 2026-12-11-fleet-safety-dashcam-event-reviewer sent msg=161
 2026-12-12-context-elicitation-evaluation-specialist sent msg=162
+2026-12-12-industrial-parts-quoting-specialist sent msg=163
