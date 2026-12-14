@@ -3,7 +3,7 @@
 Owner: Levon Gevorgyan (founder, talentsforai.com). Everything is approved by Levon before it is scheduled, EXCEPT the company-page job posts covered by "Auto-posting" below (approved by Levon 2026-11-14). Never post, schedule or send anything else without his explicit "approve". Levon's personal profile always needs his approval.
 
 ## Channels (Buffer org 6a21b6a32d4d87722f01c048, free plan: max 10 scheduled posts PER CHANNEL, no first comment, images need a public URL)
-- LinkedIn personal profile `levon-tfa`: 6a21b853c687a22dd45ea723  (3 job posts/day, ONE is a comment-bait post)
+- LinkedIn personal profile `levon-tfa`: 6a21b853c687a22dd45ea723  (NO DRAFTS, NO POSTS since 2026-12-14, see "Personal profile")
 - LinkedIn company page `talents-for-ai`: 6a21b853c687a22dd45ea724  (same 3 jobs, links in text, NO bait, no "tag someone" line). AUTO-POSTED, see "Auto-posting"
 - Facebook page `Talents for AI`: 6ac9d50f6a5c39ccb66db01e  (same 3 jobs, links in text, NO bait; AUTO-POSTED like the company page; create_post needs metadata {"facebook":{"type":"post"}})
 - Telegram: no tool. Prepare a Telegram text per post for Levon to paste himself, ready to paste as is (Levon, 2026-11-22): write out EVERY link in full (one per country/language/role, never 'same pattern for the rest'), each with ?utm_source=telegram&utm_medium=social&utm_campaign=jobs&utm_content=page, flags, short, and the 4 hashtags at the end (no Telegram follow line in Telegram posts).
@@ -23,11 +23,8 @@ Checks (ALL must pass, otherwise leave that post as a DRAFT and say why in the d
 6. Max 3 auto posts per day per channel, and each channel stays under the 10-scheduled-post limit.
 Digest: the final message always lists what was auto-scheduled (job, time, link) and what was held, with reasons. Never edit or delete posts Levon made himself.
 
-## Content split (decided 2026-11-14 from 30 days of LinkedIn data)
-- Company page = job feed (about 173 impressions and 4.7% click rate per post). Personal profile = stories, opinions, questions (about 4x the company page's reach), plus a repost of only the 1-2 best TFA jobs a week. Do NOT mirror the company posts on the profile. Best-performing roles so far: data annotation generalist, English voice recording, AI quality analyst, music/sound annotation.
-- Personal profile target: about 3 posts a week (stories with real numbers, questions that get one-line answers, at most 1-2 bait/job reposts). Always draft for Levon's approval; never invent stories or numbers.
-- Promos such as RoastMyCV codes go on the company page or inside a story, not as a standalone personal post.
-- Bait comments: Levon checks once a day.
+## Personal profile (Levon, 2026-12-14): OFF
+Levon no longer publishes jobs through his personal LinkedIn profile. Create NOTHING in Buffer for channel 6a21b853c687a22dd45ea723: no drafts, job reposts, bait posts, stories or questions. Do not ask the Wed/Fri personal-post questions and do not add "Reply link (for commenters)" lines. Every rule below about profile or bait posts is inactive. This overrides anything else in this file or the task prompt.
 
 ## Job selection
 - Sources: SME Careers, Micro1, Turing. NEVER Mercor (Mercor does not accept referrals from Armenia, Levon's country).
@@ -49,12 +46,11 @@ Digest: the final message always lists what was auto-scheduled (job, time, link)
 - Push first: `git fetch origin main` then rebase/pull before pushing.
 
 ## Daily package (Levon's 7:45am Yerevan, every day)
-1. 3 job posts for the company page (auto-posted per "Auto-posting"); Facebook gets the same 3, auto-posted; the profile gets only what the content split says (reposts of the 1-2 best jobs a week, bait only when it fits) + Telegram versions + image for each.
+1. 3 job posts for the company page (auto-posted per "Auto-posting"); Facebook gets the same 3, auto-posted; plus Telegram versions and an image for each. Nothing for the personal profile.
 2. Comment list: 5-8 recent LinkedIn posts worth commenting on, each with a ready comment (specific, adds value, no spam). If real posts cannot be found, say so and ask Levon for targets. Never invent posts.
 3. Analytics brief from the private repo `levingtn27/tfai-analytics`, file `analytics-latest.md` (GA4 property 515464087 + Search Console, pulled every morning at 07:30 by a launchd job on Levon's Mac mini and pushed there; see "Analytics feed" below). Call add_repo (owner levingtn27, repo tfai-analytics, access read), `git clone --depth 1`, read the file. Check its "Pulled:" date: if older than 1 day say "analytics stale (last pull <date>)" and use it only as background; if the repo or file is unavailable write "analytics unavailable today"; never estimate numbers. Do NOT use Windsor for GA4/Search Console (free plan returns only an empty row since 2026-10-22). Use the file's tables for: Yesterday and 7 days, top pages, channels, Search Console movers, 2-3 concrete suggestions (SEO, tools/affiliate pages, email, new sources, revenue). Mondays: weekly summary + one article idea ('is X legit' style). Known: /blog/is-mercor-legit is the best page (647 clicks/28d, position 6.2); Appen/DataAnnotation/Outlier legit pages have impressions but low CTR.
-4. Wed and Fri: one personal LinkedIn post for Levon's profile. Ask him 2-3 short questions about what really happened that week (numbers, results, lessons) and for photos. Never invent stories or numbers. His best posts were personal stories with numbers.
-5. Save everything except the auto-posted company-page and Facebook posts as Buffer DRAFTS (saveToDraft true) with images, so nothing publishes by accident. After Levon says approve (or sends edits), schedule them (edit_post with mode customScheduled and dueAt; keep assets and metadata).
-6. Final message: the package, clearly, ending with a request to reply "approve" or edits.
+4. Save everything except the auto-posted company-page and Facebook posts as Buffer DRAFTS (saveToDraft true) with images, so nothing publishes by accident. After Levon says approve (or sends edits), schedule them (edit_post with mode customScheduled and dueAt; keep assets and metadata).
+5. Final message: the package, clearly, ending with a request to reply "approve" or edits.
 
 ## Known facts
 - Analytics feed (since 2026-10-26): Levon's Mac mini runs ~/Documents/tfai-status-app/analytics-pull/daily.sh at 07:30 (launchd com.tfai.analytics), which pulls GA4 + Search Console with a service account, writes analytics-latest.md and pushes it to the private repo levingtn27/tfai-analytics. Only that summary leaves the Mac; the key stays local. Biggest known SEO opportunity (2026-10-26): /blog/is-appen-legit-an-honest-2026-review has ~54k impressions, 15 clicks, position 9.2 (query "appen review"); rewrite its title/meta. The site job pages come from SME API, Micro1, Turing feeds.
