@@ -24,3 +24,4 @@
 2026-12-13-web-research-specialist sent msg=167
 2026-12-14-android-smartphone-raters sent msg=169
 2026-12-14-webflow-developer sent msg=170
+2026-12-14-medical-chart-reviewer sent msg=171
