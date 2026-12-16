@@ -30,3 +30,4 @@
 2026-12-15-loading-supervisor-cargo-inspector sent msg=176
 2026-12-16-europe-singers-musicians-bands sent msg=178
 2026-12-16-software-developers-claude sent msg=180
+2026-12-16-graphic-digital-designers-us sent msg=181
