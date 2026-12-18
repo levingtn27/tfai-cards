@@ -35,3 +35,4 @@
 2026-12-17-physicians-pediatrics-neurology-cardiology sent msg=183
 2026-12-17-stem-ai-trainers sent msg=185
 2026-12-18-cryptanalysis-expert sent msg=186
+2026-12-18-sr-gpu-programmer sent msg=187
