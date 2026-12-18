@@ -36,3 +36,4 @@
 2026-12-17-stem-ai-trainers sent msg=185
 2026-12-18-cryptanalysis-expert sent msg=186
 2026-12-18-sr-gpu-programmer sent msg=187
+2026-12-18-engineering-specialists-gis-electronics-pm sent msg=188
