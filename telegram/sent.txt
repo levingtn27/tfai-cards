@@ -39,3 +39,4 @@
 2026-12-18-engineering-specialists-gis-electronics-pm sent msg=188
 2026-12-19-seo-digital-marketing-expert sent msg=191
 2026-12-19-statistician sent msg=192
+2026-12-19-workflows-and-integrations-swe sent msg=193
