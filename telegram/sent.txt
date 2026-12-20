@@ -41,3 +41,4 @@
 2026-12-19-statistician sent msg=192
 2026-12-19-workflows-and-integrations-swe sent msg=193
 2026-12-20-audit-and-controls-reviewer sent msg=194
+2026-12-20-pharma-medical-writer sent msg=195
