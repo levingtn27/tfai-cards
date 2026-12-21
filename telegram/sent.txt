@@ -43,3 +43,4 @@
 2026-12-20-audit-and-controls-reviewer sent msg=194
 2026-12-20-pharma-medical-writer sent msg=195
 2026-12-20-computational-neuroscientist sent msg=196
+2026-12-21-physics-experts sent msg=197
