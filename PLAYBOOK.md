@@ -20,7 +20,7 @@ Checks (ALL must pass, otherwise leave that post as a DRAFT and say why in the d
 3. The link has the UTM parameters from this playbook; the card image URL returns 200 and the card was looked at.
 4. Not a duplicate: the job (or same company+role) is not in Buffer posts of the last 14 days (list_posts) or already queued.
 5. Post follows the style rules: no em dashes, 4 hashtags (#AIJobs #RemoteWork + 2 role-relevant), Telegram follow line (new wording, see Telegram follow line section) before the hashtags, no eligibility disclaimers.
-6. Max 3 auto posts per day per channel, and each channel stays under the 10-scheduled-post limit.
+6. Schedule all 3 of the day's new job posts on each channel (11:00, 13:30, 17:00). Levon (2026-12-21): "I need at least 3 job posts daily. Both on FB and Linkedin." Posts already scheduled for today from earlier days (carried-over posts, e.g. one at 15:00) do NOT count toward the 3 and are never a reason to hold a new post. Hard ceiling: 4 job posts per day per channel in total, and each channel stays under the 10-scheduled-post limit (counted per channel; drafts don't count). This overrides the "max 3 a day per channel" wording in the task prompt.
 Digest: the final message always lists what was auto-scheduled (job, time, link) and what was held, with reasons. Never edit or delete posts Levon made himself.
 
 ## Personal profile (Levon, 2026-12-14): OFF
