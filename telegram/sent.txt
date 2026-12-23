@@ -49,3 +49,4 @@
 2026-12-22-corporate-finance-financial-modeling-expert sent msg=200
 2026-12-22-ai-trainer-earth-environmental-sciences sent msg=201
 2026-12-22-junior-machine-learning-engineer sent msg=202
+2026-12-23-competitive-data-scientist-kaggle sent msg=203
