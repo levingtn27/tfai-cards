@@ -54,3 +54,4 @@
 2026-12-23-freecad-design-expert sent msg=205
 2026-12-24-human-resources-specialist sent msg=206
 2026-12-24-associate-forward-deployed-engineer sent msg=207
+2026-12-24-military-operations-expert-ukrainian-speaking sent msg=208
