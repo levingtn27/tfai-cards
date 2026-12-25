@@ -57,3 +57,4 @@
 2026-12-24-military-operations-expert-ukrainian-speaking sent msg=208
 2026-12-25-lean-4-developer sent msg=209
 2026-12-25-senior-accounting-expert-cpa-ea sent msg=210
+2026-12-25-frontend-engineer sent msg=211
