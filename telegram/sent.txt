@@ -60,3 +60,4 @@
 2026-12-25-frontend-engineer sent msg=211
 2026-12-26-family-medicine-physician-md sent msg=212
 2026-12-26-home-video-recorder-portuguese sent msg=213
+2026-12-26-clinical-psychologist sent msg=214
