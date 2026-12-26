@@ -59,3 +59,4 @@
 2026-12-25-senior-accounting-expert-cpa-ea sent msg=210
 2026-12-25-frontend-engineer sent msg=211
 2026-12-26-family-medicine-physician-md sent msg=212
+2026-12-26-home-video-recorder-portuguese sent msg=213
