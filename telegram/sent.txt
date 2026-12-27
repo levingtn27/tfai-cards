@@ -63,3 +63,4 @@
 2026-12-26-clinical-psychologist sent msg=214
 2026-12-27-hematology-oncology-physician sent msg=215
 2026-12-27-cybersecurity-challenge-expert-tryhackme sent msg=216
+2026-12-27-business-analyst-excel-forecasting-us sent msg=217
