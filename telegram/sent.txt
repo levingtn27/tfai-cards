@@ -66,3 +66,4 @@
 2026-12-27-business-analyst-excel-forecasting-us sent msg=217
 2026-12-28-medical-coder-ccs-cic sent msg=218
 2026-12-28-robotics-data-collection-specialist-us sent msg=219
+2026-12-28-ui-ux-designer sent msg=220
