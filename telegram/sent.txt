@@ -70,3 +70,4 @@
 2026-12-29-prompt-quality-evaluator-german-hong-kong-chinese sent msg=221
 2026-12-29-video-data-collector-france sent msg=222
 2026-12-29-core-finance-expert sent msg=223
+2026-12-30-offensive-security-sme sent msg=224
