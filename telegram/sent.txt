@@ -72,3 +72,4 @@
 2026-12-29-core-finance-expert sent msg=223
 2026-12-30-offensive-security-sme sent msg=224
 2026-12-30-research-scientist-phd-task-reviewer sent msg=225
+2026-12-30-personal-account-raters-korean-japanese sent msg=226
