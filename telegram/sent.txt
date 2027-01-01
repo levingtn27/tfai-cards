@@ -78,3 +78,4 @@
 2026-12-31-biotechnology-pharmaceutical-life-sciences-expert sent msg=229
 2027-01-01-senior-us-lawyer sent msg=230
 2027-01-01-semiconductor-vlsi-design-expert sent msg=231
+2027-01-01-3d-design-game-development-expert sent msg=233
