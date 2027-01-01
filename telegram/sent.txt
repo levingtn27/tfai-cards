@@ -76,3 +76,4 @@
 2026-12-31-quantitative-finance-trading-systems-expert sent msg=227
 2026-12-31-legal-expert-international-trade-law sent msg=228
 2026-12-31-biotechnology-pharmaceutical-life-sciences-expert sent msg=229
+2027-01-01-senior-us-lawyer sent msg=230
