@@ -79,3 +79,4 @@
 2027-01-01-senior-us-lawyer sent msg=230
 2027-01-01-semiconductor-vlsi-design-expert sent msg=231
 2027-01-01-3d-design-game-development-expert sent msg=233
+2027-01-02-derivatives-counsel-isda-specialist sent msg=234
